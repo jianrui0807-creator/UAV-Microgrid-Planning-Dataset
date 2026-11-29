@@ -1,0 +1,54 @@
+category,parameter_description,manuscript_symbol,unit,value,manuscript_ref
+Horizon & Risk,Scheduling horizon steps,|Omega^T|,steps,24,Section III-A
+Horizon & Risk,Scheduling time-step duration,Delta_t,h,1.0,"Eq. (26), (32)"
+Horizon & Risk,Representative winter days per year,D_rep,days/yr,365,Eq. (24)
+Horizon & Risk,Discount rate,r,-,0.08,"Eq. (25), Section V-A"
+Horizon & Risk,CVaR confidence level,alpha,-,0.95,"Eq. (24), Section V-A"
+Horizon & Risk,Risk-aversion weight (baseline),lambda,-,1.0,"Eq. (24), Section V-A"
+Investment & Cost,PV array service lifetime,L^pv,yr,20,Eq. (25)
+Investment & Cost,Station ESS service lifetime,L^ess,yr,20,Eq. (25)
+Investment & Cost,Charging hub & port service lifetime,L^ch,yr,15,Eq. (25)
+Investment & Cost,UAV platform service lifetime,L^uav,yr,8,Eq. (25)
+Investment & Cost,PV unit capital cost,c^pv,kCNY/kW,3.5,"Eq. (25), Table I"
+Investment & Cost,ESS unit capital cost,c^ess,kCNY/kWh,1.2,"Eq. (25), Table I"
+Investment & Cost,Charging hub civil construction cost,c^site,kCNY/site,80.0,"Eq. (25), Table I"
+Investment & Cost,Charging port unit capital cost,c^port,kCNY/port,25.0,"Eq. (25), Table I"
+Investment & Cost,UAV unit procurement cost,c^uav,kCNY/unit,200.0,"Eq. (25), Table I"
+Investment & Cost,UAV flight energy unit cost,C^fly,CNY/kWh,2.0,"Eq. (26), Table I"
+Investment & Cost,UAV battery charging wear cost,"C^deg,u",CNY/kWh,2.0,"Eq. (26), Table I"
+Investment & Cost,Station ESS throughput degradation cost,"C_c^deg,e",CNY/kWh,0.15,"Eq. (26), Table I"
+Investment & Cost,Load shedding penalty coefficient,C^shed,CNY/kWh,400.0,"Eq. (26), Table I"
+Investment & Cost,PV curtailment penalty coefficient,C^curt,CNY/kWh,0.01,"Eq. (26), Table I"
+Investment & Cost,Unserved emergency supply penalty,C^unmet,CNY/kg,400.0,"Eq. (26), Table I"
+UAV Aerodynamics,Maximum UAV fleet size,N_bar^U,units,5,Eq. (30)
+UAV Aerodynamics,Empty UAV mass,m^U0,kg,300.0,Eq. (15)
+UAV Aerodynamics,Maximum cargo payload per sortie,m_bar^V,kg,100.0,Eq. (5)
+UAV Aerodynamics,Nominal ground cruising speed,v^U,m/s,30.0,Eq. (11)
+UAV Aerodynamics,Air density (winter reference),rho_a,kg/m^3,1.225,Eq. (14)
+UAV Aerodynamics,Parasitic drag coefficient,C_A,-,0.25,Eq. (14)
+UAV Aerodynamics,Equivalent front reference area,A_U,m^2,0.70,Eq. (14)
+UAV Aerodynamics,Number of rotors,n_R,-,8,Eq. (14)
+UAV Aerodynamics,Rotor radius,r_R,m,1.10,Eq. (14)
+UAV Aerodynamics,Number of blades per rotor,n_B,-,3,Eq. (14)
+UAV Aerodynamics,Rotor blade chord length,c_B,m,0.11,Eq. (14)
+UAV Aerodynamics,Rotor solidity,sigma,-,0.095,Eq. (14)
+UAV Aerodynamics,Induced-power correction factor,kappa,-,1.00,Eq. (14)
+UAV Aerodynamics,Gravitational acceleration,g,m/s^2,9.81,Eq. (14)
+UAV Aerodynamics,Onboard avionics power,P^avio,kW,0.50,Section III-B
+UAV Aerodynamics,Electric propulsion efficiency,eta^U,-,0.92,Eq. (16)
+UAV Aerodynamics,SOS2 mass breakpoints count,Q_pwl,-,4,Section III-B
+UAV Recharging,Rated UAV battery capacity,E_bar^U,kWh,28.0,"Eq. (18), (21)"
+UAV Recharging,Minimum safety battery reserve,E_ubar^U,kWh,2.8,"Eq. (20), (21)"
+UAV Recharging,Maximum recharging energy per stop,E_bar^uch,kWh,25.2,"Eq. (22), (23)"
+UAV Recharging,Charging port rated power,P^ch,kW,20.0,Section III-C
+UAV Recharging,Charger conversion efficiency,eta^ch,-,0.95,Section III-C
+UAV Recharging,Charging dwell window duration,W^dwe,h,2,Eq. (32)
+UAV Recharging,Max charging ports per station,g_bar_n,ports,3,Eq. (29)
+Microgrid ESS,Maximum ESS charging C-rate,mu^ch,h^-1,0.30,Eq. (36)
+Microgrid ESS,Maximum ESS discharging C-rate,mu^dis,h^-1,0.30,Eq. (36)
+Microgrid ESS,ESS charging efficiency,"eta^ess,ch",-,0.95,Eq. (37)
+Microgrid ESS,ESS discharging efficiency,"eta^ess,dis",-,0.95,Eq. (37)
+Microgrid ESS,Minimum ESS state of charge,SOC_min,-,0.20,Eq. (38)
+Microgrid ESS,Maximum ESS state of charge,SOC_max,-,0.95,Eq. (38)
+Microgrid ESS,Initial ESS state of charge,SOC_0,-,0.80,Eq. (39)
+Microgrid ESS,Snowstorm end-of-day autonomy reserve,SOC_storm_end,-,0.56,Section V-A

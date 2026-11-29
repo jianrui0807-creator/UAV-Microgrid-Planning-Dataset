@@ -1,0 +1,12 @@
+node_id,node_role,terrain_class,latitude_degN,longitude_degE,easting_km,northing_km,dist_from_depot_km,staff_count,south_horizon_angle_deg,sky_view_factor,winter_pv_shading_loss_pct,pv_cap_max_kW,ess_cap_max_kWh,port_cap_min,port_cap_max,daily_base_load_kWh,time_window_start_h,time_window_end_h
+W,Central_Depot,Grid_Tied_Depot,51.2586,120.7709,0.0,0.0,0.0,-,0.0,1.0,0.0,0.0,0.0,2,3,0.0,0,24
+S1,Central_Ranger_Station,Shaded_Valley,52.53,120.64,-9.11,141.37,141.67,6,19.0,0.73,36.0,28.0,180.0,0,3,52.0,7,17
+S2,Central_Ranger_Station,Open_Ridge,52.45,120.9,8.98,132.48,132.78,6,2.5,0.99,0.42,90.0,300.0,0,3,48.0,7,17
+S3,Regular_Ranger_Station,Open_Ridge,52.35,121.15,26.38,121.36,124.19,5,2.0,0.99,0.42,90.0,300.0,0,3,42.0,8,17
+S4,Regular_Ranger_Station,Open_Ridge,52.25,121.4,43.78,110.24,118.61,5,2.5,0.99,0.43,80.0,300.0,0,3,40.0,8,17
+S5,Regular_Ranger_Station,Open_Ridge,52.15,121.0,15.94,99.12,100.39,5,3.0,0.98,0.86,80.0,300.0,0,3,38.0,8,17
+S6,Remote_Outpost,Shaded_Valley,52.42,121.3,36.82,129.14,134.29,4,20.0,0.71,38.65,22.0,105.0,0,3,32.0,7,17
+S7,Remote_Outpost,Shaded_Valley,52.08,120.8,2.02,91.34,91.36,4,18.0,0.75,31.26,20.0,98.0,0,3,30.0,8,17
+S8,Regular_Ranger_Station,Open_Ridge,52.3,120.75,-1.45,115.8,115.81,5,2.5,0.99,0.42,80.0,300.0,0,3,41.0,8,17
+S9,Remote_Outpost,Open_Ridge,52.52,121.1,22.9,140.26,142.12,4,2.0,0.99,0.41,90.0,300.0,0,3,31.0,7,17
+S10,Remote_Outpost,Shaded_Valley,52.18,121.5,50.74,102.46,114.33,4,19.5,0.72,36.21,20.0,95.0,0,3,29.0,8,17
